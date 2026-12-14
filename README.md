@@ -194,10 +194,11 @@ Kiro-specific capabilities include:
 
 ## Latest Model Support
 
-This distribution includes the Wei-Shaw 0.2.25 baseline and the following model support:
+This distribution includes the Wei-Shaw 0.2.29 baseline (GPT-6.3 Astra support) and the following model support:
 
 | Provider | Model | Client model IDs |
 | --- | --- | --- |
+| OpenAI | GPT-6.3 Astra | `gpt-6.3-astra` |
 | OpenAI | GPT-6.1 Sol | `gpt-6.1-sol` |
 | Kiro | Claude Sonnet 5.5 | `claude-sonnet-5-5`, `claude-sonnet-5-5-thinking` |
 | Kiro | Claude Opus 5.5 | `claude-opus-5-5`, `claude-opus-5-5-thinking` |
@@ -217,7 +218,7 @@ Full releases provide Linux AMD64/ARM64, macOS AMD64/ARM64, and Windows AMD64 ar
 - **Concurrency Control** - Per-user and per-account concurrency limits
 - **Rate Limiting** - Configurable request and token rate limits
 - **Kiro Channel Support** - Kiro accounts are available through native Anthropic, OpenAI Responses, and Chat Completions compatible gateways
-- **Latest Models** - OpenAI GPT-6.1 Sol and Kiro Claude Sonnet/Opus 5.5 with thinking aliases
+- **Latest Models** - OpenAI GPT-6.3 Astra, GPT-6.1 Sol and Kiro Claude Sonnet/Opus 5.5 with thinking aliases
 - **Kiro Model Compatibility** - Preserve GPT-5.6, Claude Opus 4.8, and Claude Sonnet 5 model aliases
 - **Kiro Cache Emulation** - Simulate Anthropic Prompt Cache usage for Kiro groups with adjustable per-group ratios
 - **Built-in Payment System** - Supports EasyPay, Alipay, WeChat Pay, and Stripe for user self-service top-up, no separate payment service needed ([Configuration Guide](docs/PAYMENT.md))

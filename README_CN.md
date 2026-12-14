@@ -197,10 +197,11 @@ Kiro 专属能力包括：
 
 ## 最新模型支持
 
-本发行版已同步 Wei-Shaw 0.2.25 基线，支持以下模型：
+本发行版已同步 Wei-Shaw 0.2.29 基线（含 GPT-6.3 Astra），支持以下模型：
 
 | 平台 | 模型 | 客户端模型 ID |
 | --- | --- | --- |
+| OpenAI | GPT-6.3 Astra | `gpt-6.3-astra` |
 | OpenAI | GPT-6.2 Astra | `gpt-6.2-astra` |
 | OpenAI | GPT-6.2 Sol | `gpt-6.2-sol` |
 | OpenAI | GPT-6.1 Sol | `gpt-6.1-sol` |
@@ -227,7 +228,7 @@ Kiro 同时接受 dotted 写法 `claude-sonnet-5.5`、`claude-opus-5.5` 及对�
 - **并发控制** - 用户级和账号级并发限制
 - **速率限制** - 可配置的请求和 Token 速率限制
 - **Kiro 渠道支持** - Kiro 账号可通过原生 Anthropic、OpenAI Responses 和 Chat Completions 兼容网关调用
-- **最新模型** - 支持 OpenAI GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra，以及 Kiro Claude Sonnet/Opus 5.5 和 thinking 别名
+- **最新模型** - 支持 OpenAI GPT-6.3 Astra、GPT-6.2 Astra/Sol、GPT-6.1 Sol/Terra，以及 Kiro Claude Sonnet/Opus 5.5 和 thinking 别名
 - **Kiro 模型兼容** - 保留 GPT-5.6、Claude Opus 4.8、Claude Sonnet 5 的模型别名
 - **Kiro 模拟缓存** - 为 Kiro 分组模拟 Anthropic Prompt Cache 用量，并支持按分组调整模拟比例
 - **内置支付系统** - 支持 EasyPay 易支付、支付宝官方、微信官方、Stripe，用户自助充值，无需独立部署支付服务（[配置指南](docs/PAYMENT_CN.md)）
